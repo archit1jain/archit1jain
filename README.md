@@ -1,5 +1,5 @@
 ``` java
-class Life {
+public class Life {
   String name;
 
   public static void main() {
