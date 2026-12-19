@@ -1,11 +1,1 @@
-``` java
-public class Life {
-  String name;
-
-  public static void main() {
-    System.out.println("Trying to learn...!!!");
-  }
- 
-}
-
-```
+![Archit Jain — Software Enthusiast. An animated pixel-art coding desk overlooking a city at dusk.](./archit-jain.svg)
